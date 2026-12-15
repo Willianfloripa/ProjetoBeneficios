@@ -13,7 +13,7 @@ import { LoadingService } from '../../services/loading.service';
 })
 export class HomeComponent {
   isLoading: boolean = false;
-  versao: string = '6.0.0';
+  versao: string = '7.0.0';
 
   constructor(
     private router: Router,
